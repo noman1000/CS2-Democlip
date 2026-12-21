@@ -1,5 +1,7 @@
 # CS2 Democlip
 
+> **This project has moved.** CS2 Democlip is now part of [Postplant](https://github.com/TimHyatt707/Postplant), together with the CS2 2D Replay Viewer: review demos on a 2D map and turn the moments you find into in-game video clips. This repository is archived, and Democlip 0.10.0 is its last release. Get new versions from [Postplant's releases](https://github.com/TimHyatt707/Postplant/releases).
+
 Turn CS2 demos into highlight clips. A companion app to the CS2 2D Replay Viewer: it watches the
 same demo folders, finds the highlights in each new demo (multi-kills, clutches, special kills) and
 records them as real in-game video from the player's own view, with sound, through CS2 and
